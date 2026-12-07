@@ -1,0 +1,242 @@
+/* Portfolio Abderrahman Samadi
+   Cours : Développement Web — EMSI Tanger
+   Prof : Houda ZAIM */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0f0f0f;
+  color: #cccccc;
+}
+
+/* NAVIGATION */
+header {
+  background-color: #111111;
+  padding: 16px 32px;
+  position: sticky;
+  top: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #5b8db5;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul a {
+  color: #888888;
+  text-decoration: none;
+}
+
+nav ul a:hover {
+  color: #5b8db5;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 32px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.gris {
+  background-color: #161616;
+  max-width: 100%;
+  padding: 60px 32px;
+}
+
+.gris h2,
+.gris .grille,
+.gris .formation-item {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.gris h2 {
+  display: block;
+  width: fit-content;
+}
+
+h2 {
+  color: #f0f0f0;
+  font-size: 1.5rem;
+  margin-bottom: 32px;
+  border-bottom: 2px solid #5b8db5;
+  padding-bottom: 8px;
+  display: inline-block;
+}
+
+/* ACCUEIL */
+#accueil {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+#accueil h1 {
+  font-size: 3.5rem;
+  color: #f0f0f0;
+  margin-bottom: 16px;
+}
+
+#accueil h1 strong {
+  color: #5b8db5;
+}
+
+#accueil > p {
+  color: #888888;
+  margin-bottom: 32px;
+}
+
+.boutons {
+  display: flex;
+  gap: 16px;
+}
+
+.btn1 {
+  background-color: #5b8db5;
+  color: white;
+  padding: 12px 28px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn2 {
+  background-color: transparent;
+  color: #888888;
+  padding: 12px 28px;
+  text-decoration: none;
+  font-weight: bold;
+  border: 2px solid #333333;
+}
+
+.btn1:hover {
+  background-color: #3d6a8a;
+}
+.btn2:hover {
+  color: #5b8db5;
+  border-color: #5b8db5;
+}
+
+/* À PROPOS */
+.photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #5b8db5;
+  display: block;
+  margin-bottom: 20px;
+}
+
+#apropos p {
+  margin-bottom: 8px;
+}
+
+/* FORMATION */
+.formation-item {
+  margin-bottom: 28px;
+}
+
+.annee {
+  color: #5b8db5;
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+}
+
+.formation-item h3 {
+  color: #f0f0f0;
+  margin-bottom: 4px;
+}
+
+/* COMPETENCES */
+.skill {
+  margin-bottom: 16px;
+  max-width: 600px;
+}
+
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.skill-header p {
+  margin: 0;
+}
+
+.pct {
+  color: #5b8db5;
+}
+
+.barre {
+  background-color: #222222;
+  height: 6px;
+  border-radius: 3px;
+}
+
+.barre div {
+  background-color: #5b8db5;
+  height: 100%;
+  border-radius: 3px;
+}
+
+/* PROJETS */
+.grille {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.carte {
+  background-color: #1a1a1a;
+  border: 1px solid #222222;
+  padding: 20px;
+  flex: 1;
+  min-width: 220px;
+}
+
+.carte:hover {
+  border-color: #5b8db5;
+}
+
+.carte h3 {
+  color: #f0f0f0;
+  margin-bottom: 8px;
+}
+
+/* CONTACT */
+#contact p {
+  margin-bottom: 14px;
+  font-size: 1rem;
+}
+
+#contact a {
+  color: #5b8db5;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #0c0c0c;
+  color: #444444;
+  font-size: 0.85rem;
+}
